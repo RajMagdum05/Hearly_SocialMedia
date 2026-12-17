@@ -19,3 +19,4 @@ Founder: work through `01_Brief/FOUNDER_CHECKLIST.md` before sharing this folder
 | 07_Old_Voice_Isolation_Posts | Screenshots + keep/archive/delete audit |
 | 08_Drafts_For_Review | Drafts that need founder OK |
 | 09_Published | Final exported posts, named YYYY-MM-DD_platform_topic |
+| 10_Website | Website design requirements and notes (`WEBSITE_DESIGN_REQUIREMENTS.md`), assets, references |
